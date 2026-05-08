@@ -3,7 +3,7 @@
 A full-stack barbershop booking platform where:
 
 * Clients can view available barbers and services.
-* Book, cancel, or reschedule appointments.
+* Book, cancel, or, reschedule appointments.
 * Barbers manage their schedules.
 * The system sends automatic reminders and real-time updates.
 
